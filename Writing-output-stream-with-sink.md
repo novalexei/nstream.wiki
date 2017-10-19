@@ -84,6 +84,6 @@ __nova::stream__ also provides a number of predefined classes for buffering:
 outstream<string_sink<char>, buffer_1k> out;
 ```
 
-Back to the [Tutorial](Tutorial)
+Back to the [Tutorial](nstream-Tutorial)
 
-Or to the next: []()
+Or to the next: [Writing input stream with source](Writing-input-stream-with-source)
