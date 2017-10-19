@@ -6,6 +6,7 @@ Writing C++ input/output streams with __nova::stream__ is as easy as writing you
 - [Writing output stream with sink](Writing-output-stream-with-sink)
 - [Writing input stream with in_buffer_provider](Writing-input-stream-with-in_buffer_provider)
 - [Writing output stream with out_buffer_provider](Writing-output-stream-with-out_buffer_provider)
+- [Input-output with shared devices](Input-output-with-shared-devices)
 
 Appendices:
 
