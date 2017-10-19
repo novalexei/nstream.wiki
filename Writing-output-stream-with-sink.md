@@ -1,6 +1,6 @@
 ## Writing output stream with sink.
 
-In order to write your own output stream with __nova::stream__ you'll need to write _sink_ class. The _sink__ class has the following requirements:
+In order to write your own output stream with __nova::stream__ you'll need to write _sink_ class. The _sink_ class has the following requirements:
 
 - It should have type definitions for character type and for category (which in this case is always _sink_):
 
