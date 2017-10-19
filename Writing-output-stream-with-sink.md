@@ -72,7 +72,7 @@ This is it.
 
 ### Buffering
 
-By default __nova::ostream__ is unbuffered, but you can request buffering. Template class __nova::ostream__ accepts buffering info class as a second template argument. For example if we want to have 1Kb buffer we can create the object as follows:
+Same as [nova::instream](Writing-input-stream-with-source) _nova::outstream_ accepts buffering as a second template argument (by default _nova::outstream_ is unbuffered):
 
 ```cpp
 outstream<string_sink<char>, buffering<1024>> out;
@@ -86,4 +86,4 @@ outstream<string_sink<char>, buffer_1k> out;
 
 Back to the [Tutorial](nstream-Tutorial)
 
-Or to the next: [Writing input stream with source](Writing-input-stream-with-source)
+Or to the next: [Writing input stream with in_buffer_provider](Writing-input-stream-with-in_buffer_provider)
