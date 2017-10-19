@@ -80,4 +80,4 @@ instream<string_ref_source<char>, buffer_1k> in{s};
 
 Back to the [Tutorial](nstream-Tutorial)
 
-Or to the next: [Writing output stream with sink]Writing-output-stream-with-sink)
+Or to the next: [Writing output stream with sink](Writing-output-stream-with-sink)
