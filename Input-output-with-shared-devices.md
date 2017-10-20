@@ -14,7 +14,7 @@ typedef /* character type */   char_type;
 
 - It should implement all the methods needed by both _in_category_ and _out_category_
 
-- After that this _device_instream_ and _device_outstream_ should be created with the instances of this _device_ class.
+- After that this _device_instream_ and _device_outstream_ should be created with the instance of this _device_ class.
 
 ### Example
 
