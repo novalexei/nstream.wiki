@@ -13,3 +13,5 @@ Here are the result:
 | stringstream | 6002 | 8224 |
 | boost::iostreams | 4567 | 24704 |
 | nova::stream | 3890 | 8272 |
+
+Back to the [Tutorial](nstream-Tutorial)
