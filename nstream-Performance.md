@@ -10,8 +10,8 @@ Here are the result:
 
 | stream | Execution time (ms) | Compiled size delta in bytes (stripped) |
 | --- | --- | --- |
-| std::stringstream | 6002 | 8224 |
-| boost::iostreams | 4567 | 24704 |
-| nova::stream | 3890 | 8272 |
+| _std::stringstream_ | 6002 | 8224 |
+| _boost::iostreams_ | 4567 | 24704 |
+| _nova::stream_ | 3890 | 8272 |
 
 Back to the [Tutorial](nstream-Tutorial)
