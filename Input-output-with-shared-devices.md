@@ -1,6 +1,6 @@
 ## Input-output with shared devices
 
-__nova::stream__ doesn't support _iostream_ for various reasons. One of them is that I have never needed one in my work. Many languages (like Java) don't have iostreams at all, but if you still want to have shared buffer for input and output in __nova::stream__ you can achieve it with __device_instream__ and __device_outstream__.
+__nova::stream__ doesn't support _iostream_ for various reasons. One of them is that I have never needed one in my work. Many languages (like Java) don't have iostreams at all and I don't see any complains about this. But if you still want to have shared buffer for input and output in __nova::stream__ you can achieve it with __device_instream__ and __device_outstream__.
 
 In order to do this we will need to write _device_ class with the following requirements:
 
