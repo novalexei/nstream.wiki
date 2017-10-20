@@ -10,7 +10,7 @@ Here are the result:
 
 | stream | Execution time (ms) | Compiled size (stripped) |
 | --- | --- | --- |
-| stringstream | 6002 | 8224 |
+| std::stringstream | 6002 | 8224 |
 | boost::iostreams | 4567 | 24704 |
 | nova::stream | 3890 | 8272 |
 
