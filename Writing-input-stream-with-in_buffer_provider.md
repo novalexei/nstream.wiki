@@ -68,4 +68,4 @@ Simple. Isn't it?
 
 Back to the [Tutorial](nstream-Tutorial)
 
-Or to the next: [Writing out stream with out_buffer_provider](Writing-out_stream-with-out_buffer_provider)
+Or to the next: [Writing output stream with out_buffer_provider](Writing-output-stream-with-out_buffer_provider)
