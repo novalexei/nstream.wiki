@@ -15,7 +15,7 @@ typedef /* character type */   char_type;
 std::pair<const char_type*, std::size_t> get_in_buffer();
 ```
 
-Method _get_in_buffer_ returns _std::pair_ containing buffer for the stream to use and number of characters available for the stream to use. This method can (and will) be called multiple times until it returns ```{nullptr, 0}```.
+Method _get_in_buffer_ returns _std::pair_ containing buffer for the stream to use and number of characters available in this buffer. This method can (and will) be called multiple times until it returns ```{nullptr, 0}```.
 
 Note that in C++17 this method can also return ```std::tuple<const char_type*, std::size_t>``` or ```struct {const char_type*, std::size_t}```
 
