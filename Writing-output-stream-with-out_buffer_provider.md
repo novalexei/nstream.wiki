@@ -20,7 +20,7 @@ Method _get_out_buffer_ returns _std::pair_ containing buffer for the stream to 
 
 Note that in C++17 this method can also return ```std::tuple<char_type*, std::size_t>``` or ```struct {char_type*, std::size_t}```
 
-Method _flush_ is called when the stream is either flushed or closed. As the argument it receives the number of characters starting from the beginning of the buffer returned by the last call to _get_out_buffer_ was written be the stream so far.
+Method _flush_ is called when the stream is either flushed or closed. As the argument it receives the number of characters written be the stream so far starting from the beginning of the buffer returned by the last call to _get_out_buffer_.
 
 ### Example
 Output buffer provider might be a bit tricky to write because it needs to take care of the buffer grouth and keep track of the current written size. Let's write simple dynamically allocated buffer.
