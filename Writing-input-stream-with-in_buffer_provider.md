@@ -21,7 +21,7 @@ Note that in C++17 this method can also return ```std::tuple<const char_type*, s
 
 ### Example
 
-Let's try to rewrite the source from [the first chapter](Writing-input-stream-with-source) as _in_buffer_provider_:
+Let's try to rewrite the source from [the first section](Writing-input-stream-with-source) as _in_buffer_provider_:
 
 ```cpp
 #include <nova/io.h>
