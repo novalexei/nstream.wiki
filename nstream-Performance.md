@@ -8,7 +8,7 @@ This is very quick performance test of various string streams. In this test we w
 
 Here are the result:
 
-| stream | Execution time (ms) | Compiled size (stripped) |
+| stream | Execution time (ms) | Compiled size delta (stripped) |
 | --- | --- | --- |
 | std::stringstream | 6002 | 8224 |
 | boost::iostreams | 4567 | 24704 |
