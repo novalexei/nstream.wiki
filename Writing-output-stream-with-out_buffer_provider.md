@@ -16,7 +16,7 @@ std::pair<char_type*, std::size_t> get_out_buffer();
 void flush(std::size_t size);
 ```
 
-Method _get_out_buffer_ returns _std::pair_ containing buffer for the stream buffer to use and number of characters available for the stream to use. If this method returns ```{nullptr, 0}``` it means that no more characters can be written into the output buffer.
+Method _get_out_buffer_ returns _std::pair_ containing buffer for the stream to use and number of characters available in this buffer. If this method returns ```{nullptr, 0}``` it means that no more characters can be written into the output buffer.
 
 Note that in C++17 this method can also return ```std::tuple<char_type*, std::size_t>``` or ```struct {char_type*, std::size_t}```
 
