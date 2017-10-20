@@ -18,7 +18,7 @@ typedef /* character type */   char_type;
 
 ### Example
 
-As an example let's write a simple device with string buffer. For the demonstration we will use _sink_ as _out_category_ and _in_buffer_provider_ as _in_category.
+As an example let's write a simple device with string buffer. For the demonstration we will use _sink_ as _out_category_ and _in_buffer_provider_ as _in_category_.
 
 ```cpp
 #include <nova/io.h>
