@@ -4,7 +4,7 @@ __nova::stream__ doesn't support _iostream_ for various reasons. One of them is 
 
 In order to do this we will need to write _device_ class with the following requirements:
 
-- It should have type definitions for character type, for in_category and out_category:
+- It should have type definitions for character type, for in_category (_source_ or _in_buffer_provider_) and out_category (_sink_ or _out_buffer_provider_):
 
 ```cpp
 typedef /* input category */   in_category;
