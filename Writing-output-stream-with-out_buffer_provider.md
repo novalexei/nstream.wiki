@@ -35,7 +35,8 @@ public:
     typedef out_buffer_provider           category;
 
     explicit buffer_sink(std::size_t initial_capacity = 16) :
-            _buffer{new char_type[initial_capacity]}, _size{0}, _capacity{initial_capacity} {}
+            _buffer{new char_type[initial_capacity]}, _size{0},
+            _capacity{initial_capacity} {}
 
     ~buffer_sink() { delete[] _buffer; }
 
