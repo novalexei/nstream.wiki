@@ -40,14 +40,16 @@ public:
     explicit string_device(string_type str) : _buffer{std::move(str)} {}
     ~string_device() noexcept = default;
 
-    std::streamsize write(const CharT* s, std::streamsize n)
+    /* sink methods */
+    std::streamsize write(const char_type* s, std::streamsize n)
     {
         _buffer.append(s, n);
         return n;
     }
     void flush() { }
 
-    std::pair<const CharT*, std::size_t> get_in_buffer()
+    /* in_buffer_provider method */
+    std::pair<const char_type*, std::size_t> get_in_buffer()
     {
         if (_in_size == _buffer.size()) return {nullptr, 0};
         auto in_start = _in_size;
