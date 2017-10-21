@@ -70,13 +70,13 @@ int main()
 By default __nova::instream__ is unbuffered. Template class __nova::instream__ accepts buffering info class as a second template argument. For example if we want to have 1Kb buffer we can create the object as follows:
 
 ```cpp
-instream<string_ref_source<char>, buffering<1024>> in{s};
+instream<string_source<char>, buffering<1024>> in{s};
 ```
 
 or
 
 ```cpp
-instream<string_ref_source<char>, buffer_1k> in{s};
+instream<string_source<char>, buffer_1k> in{s};
 ```
 
 Back to the [Tutorial](nstream-Tutorial)
