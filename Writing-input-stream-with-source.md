@@ -27,16 +27,17 @@ Let's write simple replacement for __std::istringstream__
 using namespace nova;
 
 template<typename CharT>
-class string_ref_source
+class string_source
 {
 public:
     typedef source                   category;
+
     typedef CharT                    char_type;
     typedef std::basic_string<CharT> string_type;
 
-    explicit string_ref_source(const string_type& str) : _buffer{str} {}
+    explicit string_source(string_type str) : _buffer{std::move(str)} {}
 
-    std::streamsize read(char_type* s, std::streamsize n)
+    inline std::streamsize read(CharT* s, std::streamsize n)
     {
         if (ptr >= _buffer.size()) return 0;
         std::streamsize toWrite = n < _buffer.size() - ptr ? n : _buffer.size() - ptr;
@@ -45,7 +46,7 @@ public:
         return toWrite;
     }
 private:
-    const string_type& _buffer;
+    const string_type _buffer;
     typename string_type::size_type ptr = 0;
 };
 ```
@@ -56,7 +57,7 @@ And here is how it can be used:
 int main()
 {
     std::string s{"123 456"};
-    instream<string_ref_source<char>> in{s};
+    instream<string_source<char>> in{s};
     int i1, i2;
     in >> i1 >> i2;
     std::cout << i1 << " " << i2 << std::endl;
