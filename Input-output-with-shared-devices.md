@@ -64,7 +64,7 @@ private:
 };
 ```
 
-Now we create and use streams with it:
+Now we create an instance of it and use streams with it:
 
 ```cpp
 int main()
