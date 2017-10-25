@@ -70,7 +70,7 @@ private:
 };
 ```
 
-Some small string optimization can be used here, but for the demonstration purpose this one will work just fine. This buffer provider can be used as usual:
+Small string optimization can be used here, but for the demonstration purpose this one will work just fine. This buffer provider can be used as usual:
 
 ```cpp
 int main()
