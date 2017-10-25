@@ -37,7 +37,7 @@ public:
 
     explicit string_source(string_type str) : _buffer{std::move(str)} {}
 
-    inline std::streamsize read(char_type* s, std::streamsize n)
+    std::streamsize read(char_type* s, std::streamsize n)
     {
         if (ptr >= _buffer.size()) return 0;
         std::streamsize toWrite = n < _buffer.size() - ptr ? n : _buffer.size() - ptr;
