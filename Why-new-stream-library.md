@@ -8,7 +8,7 @@
 So how is __nova::stream__ different from __boost::iostreams__?
 
 - __nova::stream__ is a single include file and has no dependencies;
-- __nova::stream__ doesn't support a lot of features supported by __boost::iostreams__. Important not supported features include: _filters_ and _iostream_ (thought __nova::stream__ supports devices shared between input and output streams - see ["Input-output with shared devices"](Input-output-with-shared-devices))
+- __nova::stream__ doesn't support a lot of features supported by __boost::iostreams__. Important not supported features include: _filters_ and _iostream_ (though __nova::stream__ supports devices shared between input and output streams - see ["Input-output with shared devices"](Input-output-with-shared-devices))
 - __nova::stream__ supports buffer providers for streams which under some circumstances might improve performance (see ["Performance comparison"](nstream-Performance)).
 
 Back to the [Tutorial](nstream-Tutorial)
