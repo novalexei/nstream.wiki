@@ -83,6 +83,6 @@ int main()
 }
 ```
 
-Or to the next: [Input-output with shared devices](Input-output-with-shared-devices)
+To the next section: [Input-output with shared devices](Input-output-with-shared-devices)
 
 Back to the [Tutorial](nstream-Tutorial)
