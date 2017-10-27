@@ -1,6 +1,6 @@
 ## Writing input stream with in_buffer_provider
 
-After we wrote [input stream with a source](Writing-input-stream-with-source) we might think: why couldn't we just give that string buffer directly to _instream_ instead of writing its characters into intermediary buffer? If we only could do this there would not be any need to allocate a buffer for the stream and to copy the bytes to that buffer. That could give us some performance and memory advantages. Fortunately, with __nova::stream__ we can do exactly that. In order to do that we need to write _in_buffer_provider_ class. This class has the following requirements:
+After we wrote [input stream with a source](Writing-input-stream-with-source) we might think: why couldn't we just give that string buffer directly to _instream_ instead of writing its characters into an intermediary buffer? If we only could do this there would not be any need to allocate a buffer for the stream and to copy the bytes to that buffer. That could give us some performance and memory advantages. Fortunately, with __nova::stream__ we can do exactly that. In order to do that we need to write _in_buffer_provider_ class. This class has the following requirements:
 
 - It should have type definitions for character type and for category (which in this case is always _in_buffer_provider_):
 
