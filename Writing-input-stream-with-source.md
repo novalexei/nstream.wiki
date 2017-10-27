@@ -79,6 +79,6 @@ or
 instream<string_source<char>, buffer_1k> in{s};
 ```
 
-Back to the [Tutorial](nstream-Tutorial)
+To the next section: [Writing output stream with sink](Writing-output-stream-with-sink)
 
-Or to the next: [Writing output stream with sink](Writing-output-stream-with-sink)
+Back to the [Tutorial](nstream-Tutorial)
