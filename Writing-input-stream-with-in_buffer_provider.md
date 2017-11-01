@@ -64,7 +64,7 @@ int main()
 }
 ```
 
-Simple. Isn't it?
+Simple. Isn't it? Check out its [performance](nstream-Performance).
 
 To the next section: [Writing output stream with out_buffer_provider](Writing-output-stream-with-out_buffer_provider)
 
