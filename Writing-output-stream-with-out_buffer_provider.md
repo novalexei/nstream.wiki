@@ -16,11 +16,11 @@ std::pair<char_type*, std::size_t> get_out_buffer();
 void flush(std::size_t size);
 ```
 
-Method _get_out_buffer_ returns _std::pair_ containing buffer for the stream to use and number of characters available in this buffer. If this method returns ```{nullptr, 0}``` it means that no more characters can be written into the output buffer.
+Method _get_out_buffer_ returns _std::pair_ containing a buffer for the stream to use and number of characters available in this buffer. If this method returns ```{nullptr, 0}``` it means that no more characters can be written into the output buffer.
 
 Note that in C++17 this method can also return ```std::tuple<char_type*, std::size_t>``` or ```struct {char_type*, std::size_t}```
 
-Method _flush_ is called when the stream is either flushed or closed. As the argument it receives the number of characters written to the stream since last call to _get_out_buffer_ or _flush_.
+Method _flush_ is called when the stream is either flushed or closed. As the argument it receives the number of characters written to the buffer since last call to _get_out_buffer_ or _flush_.
 
 ### Example
 Output buffer provider might be a bit tricky to write because it needs to take care of the buffer growth and keep track of the current written size. Let's write simple dynamically allocated buffer.
