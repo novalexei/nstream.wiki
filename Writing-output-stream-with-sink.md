@@ -39,9 +39,6 @@ public:
     typedef std::basic_string<CharT>      string_type;
     typedef std::basic_string_view<CharT> string_view_type;
 
-    string_sink() : _buffer{} {}
-    explicit string_sink(string_type str) : _buffer{str} {}
-
     std::streamsize write(const char_type* s, std::streamsize n)
     {
         _buffer.append(s, n);
