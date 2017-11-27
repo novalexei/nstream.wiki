@@ -34,10 +34,9 @@ class string_sink
 {
 public:
     typedef sink                          category;
-
     typedef CharT                         char_type;
+
     typedef std::basic_string<CharT>      string_type;
-    typedef std::basic_string_view<CharT> string_view_type;
 
     std::streamsize write(const char_type* s, std::streamsize n)
     {
@@ -46,7 +45,7 @@ public:
     }
     void flush() { }
 
-    string_view_type view() const { return string_view_type{_buffer}; }
+    const string_type& view() const { return _buffer; }
 private:
     string_type _buffer;
 };
