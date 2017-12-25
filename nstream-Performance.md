@@ -1,6 +1,6 @@
 ### Performance test
 
-This is very quick and informal performance test of various string streams. In this test we write random integer into string using C++ stream and read it back from that string with another stream and make sure that initial and resulting numbers are equal. The contestants:
+This is very quick and informal performance test of various string streams. In this test we write random integer into string using C++ output stream and read it back from that string with input stream and make sure that initial and resulting numbers are equal. The contestants:
 
 - Standard _std::istringstream/std::ostringstream_
 - __boost::iostreams__ with sink and source described in [boost::iostreams tutorial](http://www.boost.org/doc/libs/1_65_1/libs/iostreams/doc/index.html)
